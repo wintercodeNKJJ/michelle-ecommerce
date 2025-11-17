@@ -32,7 +32,13 @@ export default function Index() {
         } else if (prev.hours > 0) {
           return { ...prev, hours: prev.hours - 1, mins: 59, secs: 59 };
         } else if (prev.days > 0) {
-          return { ...prev, days: prev.days - 1, hours: 23, mins: 59, secs: 59 };
+          return {
+            ...prev,
+            days: prev.days - 1,
+            hours: 23,
+            mins: 59,
+            secs: 59,
+          };
         }
         return prev;
       });
@@ -241,7 +247,8 @@ export default function Index() {
                 Women Collection
               </h2>
               <p className="text-base text-black mb-6 max-w-md">
-                Little Red Hen is dedicated to producing breads using traditional
+                Little Red Hen is dedicated to producing breads using
+                traditional
               </p>
               <a
                 href="#"
@@ -271,7 +278,9 @@ export default function Index() {
                           {product.oldPrice}
                         </span>
                       </div>
-                      <span className="text-sm text-black">{product.review}</span>
+                      <span className="text-sm text-black">
+                        {product.review}
+                      </span>
                     </div>
                   </div>
                 ))}
@@ -294,7 +303,8 @@ export default function Index() {
                 Women Collection
               </h2>
               <p className="text-base text-black mb-6 max-w-md">
-                Little Red Hen is dedicated to producing breads using traditional
+                Little Red Hen is dedicated to producing breads using
+                traditional
               </p>
               <a
                 href="#"
@@ -358,7 +368,8 @@ export default function Index() {
           <div
             className="relative bg-cover bg-center min-h-[400px] md:min-h-[566px] flex items-center justify-end p-6 md:p-10"
             style={{
-              backgroundImage: "linear-gradient(rgba(217, 217, 217, 0.78), rgba(217, 217, 217, 0.78))",
+              backgroundImage:
+                "linear-gradient(rgba(217, 217, 217, 0.78), rgba(217, 217, 217, 0.78))",
             }}
           >
             <div className="bg-white/50 backdrop-blur-sm p-6 md:p-12 max-w-xl">
@@ -369,9 +380,12 @@ export default function Index() {
                 Women Collection
               </h2>
               <p className="text-base text-black mb-4 max-w-md">
-                Little Red Hen is dedicated to producing breads using traditional
+                Little Red Hen is dedicated to producing breads using
+                traditional
               </p>
-              <p className="text-orange-500 text-3xl font-medium mb-6">$45.00</p>
+              <p className="text-orange-500 text-3xl font-medium mb-6">
+                $45.00
+              </p>
 
               {/* Countdown Timer */}
               <div className="grid grid-cols-4 gap-4 md:gap-8 mb-8">
@@ -433,9 +447,13 @@ export default function Index() {
                   />
                 </div>
                 <div className="flex flex-col gap-3">
-                  <h3 className="text-2xl font-medium text-black">Contact Us</h3>
+                  <h3 className="text-2xl font-medium text-black">
+                    Contact Us
+                  </h3>
                   <div className="flex items-center gap-3">
-                    <span className="text-xl font-medium text-black">$56,89</span>
+                    <span className="text-xl font-medium text-black">
+                      $56,89
+                    </span>
                     <span className="text-xl font-medium text-gray-500 line-through">
                       $56,89
                     </span>
