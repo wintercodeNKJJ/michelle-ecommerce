@@ -14,7 +14,13 @@ export default {
     },
     extend: {
       fontFamily: {
-        montserrat: ['Montserrat', '-apple-system', 'Roboto', 'Helvetica', 'sans-serif'],
+        montserrat: [
+          "Montserrat",
+          "-apple-system",
+          "Roboto",
+          "Helvetica",
+          "sans-serif",
+        ],
       },
       colors: {
         border: "hsl(var(--border))",
